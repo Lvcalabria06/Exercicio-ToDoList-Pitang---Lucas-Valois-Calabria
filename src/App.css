@@ -1,0 +1,94 @@
+/* fundo geral */
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color:#0f172a; /* azul escuro */
+  color:white;
+}
+
+/* container principal */
+
+#root {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* card principal */
+
+.card {
+  background-color:#1e293b; /* azul escuro mais claro */
+  padding:2em;
+  border-radius:10px;
+  box-shadow:0px 5px 20px rgba(0,0,0,0.5);
+}
+
+/* input */
+
+input{
+  width:65%;
+  padding:10px;
+  border-radius:6px;
+  border:none;
+  margin-right:10px;
+  font-size:16px;
+  background-color:#334155;
+  color:white;
+}
+
+input::placeholder{
+  color:#cbd5f5;
+}
+
+/* botões */
+
+button{
+  padding:8px 14px;
+  border:none;
+  border-radius:6px;
+  background-color:#3b82f6;
+  color:white;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+button:hover{
+  background-color:#2563eb;
+}
+
+/* lista de tarefas */
+
+.task{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#334155;
+  padding:10px;
+  margin-top:10px;
+  border-radius:6px;
+}
+
+/* texto da tarefa */
+
+.task span{
+  cursor:pointer;
+  font-size:16px;
+}
+
+/* botão remover */
+
+.remove-btn{
+  background:#ef4444;
+}
+
+.remove-btn:hover{
+  background:#dc2626;
+}
+
+/* pomodoro */
+
+.pomodoro{
+  margin-bottom:30px;
+}
